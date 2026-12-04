@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#07070a" />
+  <meta name="description" content="AETHER — премиальный интерактивный лендинг с 3D, GSAP, Lenis, Swiper и микровзаимодействиями." />
+  <title>AETHER — Digital Experience</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@14.2.0/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.26/dist/lenis.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/splitting@1.0.6/dist/splitting.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/splitting@1.0.6/dist/splitting-cells.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-loader" aria-hidden="true">
+    <div class="loader-mark">A</div>
+    <div class="loader-line"><span></span></div>
+    <div class="loader-percent">000</div>
+  </div>
+
+  <div class="noise" aria-hidden="true"></div>
+  <div class="aurora aurora-a" aria-hidden="true"></div>
+  <div class="aurora aurora-b" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <div class="cursor" aria-hidden="true"><span></span></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <a class="brand magnetic" href="#top" aria-label="AETHER, на главную">
+      <span class="brand-mark">A</span>
+      <span class="brand-text">AETHER</span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Главная навигация">
+      <a href="#work">Проекты</a>
+      <a href="#system">Система</a>
+      <a href="#process">Процесс</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+
+    <button class="menu-toggle magnetic" aria-label="Открыть меню" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <aside class="menu-panel" aria-hidden="true">
+    <div class="menu-panel-inner">
+      <div class="menu-kicker">NAVIGATION / 2026</div>
+      <a href="#work" class="menu-link">01. Проекты</a>
+      <a href="#system" class="menu-link">02. Система</a>
+      <a href="#process" class="menu-link">03. Процесс</a>
+      <a href="#contact" class="menu-link">04. Контакты</a>
+      <div class="menu-meta">Алматы / Астана · Digital craft · Available now</div>
+    </div>
+  </aside>
+
+  <main>
+    <section class="hero section-shell">
+      <canvas id="webgl" aria-hidden="true"></canvas>
+      <div class="hero-grid"></div>
+
+      <div class="hero-copy">
+        <div class="eyebrow reveal-up">DIGITAL EXPERIENCE · 2026</div>
+        <h1 class="hero-title" data-splitting>
+          DESIGN<br />BEYOND<br /><span>EXPECTED.</span>
+        </h1>
+        <div class="hero-bottom reveal-up">
+          <p>Сайт, который ощущается как продукт: быстрый, адаптивный, интерактивный и визуально дорогой.</p>
+          <a class="orb-button magnetic" href="#work">
+            <span>Смотреть</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M5 13l7 7 7-7"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-badge reveal-up">
+        <span>SCROLL</span>
+        <div class="badge-orbit"></div>
+      </div>
+    </section>
+
+    <section class="marquee-wrap" aria-label="Технологии">
+      <div class="marquee-track">
+        <span>CREATIVE DEVELOPMENT</span><i>✦</i><span>WEBGL</span><i>✦</i><span>MOTION</span><i>✦</i><span>INTERACTION</span><i>✦</i><span>PREMIUM UI</span><i>✦</i>
+        <span>CREATIVE DEVELOPMENT</span><i>✦</i><span>WEBGL</span><i>✦</i><span>MOTION</span><i>✦</i><span>INTERACTION</span><i>✦</i><span>PREMIUM UI</span><i>✦</i>
+      </div>
+    </section>
+
+    <section class="intro section-shell" id="system">
+      <div class="section-label reveal-up">[ 01 / EXPERIENCE SYSTEM ]</div>
+      <div class="intro-layout">
+        <h2 class="display-copy" data-splitting>Не просто красиво.<br>Каждый эффект работает<br><em>на ощущение качества.</em></h2>
+        <div class="intro-side">
+          <p class="reveal-up">Архитектура построена так, чтобы desktop выглядел кинематографично, а mobile оставался быстрым, чистым и удобным.</p>
+          <div class="metric-grid">
+            <article class="metric glass tilt-card"><strong data-count="60">0</strong><span>FPS target</span></article>
+            <article class="metric glass tilt-card"><strong data-count="9">0</strong><span>design systems</span></article>
+            <article class="metric glass tilt-card"><strong data-count="100">0</strong><span>% responsive</span></article>
+            <article class="metric glass tilt-card"><strong>∞</strong><span>customizable</span></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bento section-shell">
+      <div class="bento-grid">
+        <article class="bento-card bento-large tilt-card reveal-card">
+          <div class="card-top"><span>01</span><span>WEBGL OBJECT</span></div>
+          <div class="holo-sphere" aria-hidden="true"><span></span></div>
+          <div class="card-copy"><h3>Живая 3D-сцена</h3><p>Three.js реагирует на мышь, скролл и размер экрана.</p></div>
+        </article>
+
+        <article class="bento-card tilt-card reveal-card">
+          <div class="card-top"><span>02</span><span>MOTION</span></div>
+          <div class="motion-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="card-copy"><h3>GSAP Motion</h3><p>Точная режиссура появления, переходов и параллакса.</p></div>
+        </article>
+
+        <article class="bento-card tilt-card reveal-card">
+          <div class="card-top"><span>03</span><span>SCROLL</span></div>
+          <div class="kinetic-word" data-text="SMOOTH">SMOOTH</div>
+          <div class="card-copy"><h3>Lenis Scroll</h3><p>Плавное движение без ощущения тяжёлого сайта.</p></div>
+        </article>
+
+        <article class="bento-card bento-wide tilt-card reveal-card">
+          <div class="card-top"><span>04</span><span>MICRO INTERACTIONS</span></div>
+          <div class="micro-demo">
+            <button class="demo-pill magnetic">MAGNETIC</button>
+            <div class="demo-switch" role="presentation"><span></span></div>
+            <div class="demo-ring"></div>
+          </div>
+          <div class="card-copy"><h3>Микровзаимодействия</h3><p>Курсор, магнитные элементы, hover‑глубина и tactile‑ощущение интерфейса.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="work section-shell" id="work">
+      <div class="work-heading">
+        <div class="section-label reveal-up">[ 02 / SELECTED WORK ]</div>
+        <h2 class="display-copy" data-splitting>Проекты, которые<br><em>хочется листать.</em></h2>
+      </div>
+
+      <div class="swiper work-swiper">
+        <div class="swiper-wrapper">
+          <article class="swiper-slide project-slide">
+            <div class="project-visual visual-a">
+              <div class="project-device"><div class="device-ui"><span></span><span></span><span></span></div></div>
+              <span class="project-index">01</span>
+            </div>
+            <div class="project-meta"><h3>NØVA / Fashion</h3><p>Art direction · UI · Motion</p></div>
+          </article>
+          <article class="swiper-slide project-slide">
+            <div class="project-visual visual-b">
+              <div class="chromatic-disc"></div>
+              <span class="project-index">02</span>
+            </div>
+            <div class="project-meta"><h3>ORBIT / AI Lab</h3><p>WebGL · Identity · Product</p></div>
+          </article>
+          <article class="swiper-slide project-slide">
+            <div class="project-visual visual-c">
+              <div class="mesh-card"><span>A</span></div>
+              <span class="project-index">03</span>
+            </div>
+            <div class="project-meta"><h3>ARCO / Architecture</h3><p>Editorial · 3D · Development</p></div>
+          </article>
+          <article class="swiper-slide project-slide">
+            <div class="project-visual visual-d">
+              <div class="portal"><span></span></div>
+              <span class="project-index">04</span>
+            </div>
+            <div class="project-meta"><h3>KAI / Culture</h3><p>Strategy · Creative code</p></div>
+          </article>
+        </div>
+        <div class="work-controls">
+          <div class="swiper-scrollbar"></div>
+          <div class="slide-count"><span class="current-slide">01</span><i>/</i><span>04</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="manifesto section-shell">
+      <div class="manifesto-orb" aria-hidden="true"></div>
+      <div class="manifesto-lines">
+        <p class="manifesto-line">БЫСТРО — НЕ ЗНАЧИТ ПРОСТО.</p>
+        <p class="manifesto-line">КРАСИВО — НЕ ЗНАЧИТ ТЯЖЕЛО.</p>
+        <p class="manifesto-line">ЭФФЕКТНО — НЕ ЗНАЧИТ НЕУДОБНО.</p>
+      </div>
+      <p class="manifesto-note reveal-up">Идеальный интерфейс балансирует визуальный вау‑эффект, скорость и понятность.</p>
+    </section>
+
+    <section class="process section-shell" id="process">
+      <div class="process-head">
+        <div class="section-label reveal-up">[ 03 / PROCESS ]</div>
+        <h2 class="display-copy" data-splitting>От идеи до<br><em>живого продукта.</em></h2>
+      </div>
+      <div class="process-list">
+        <article class="process-item"><span>01</span><h3>Direction</h3><p>Смысл, структура, визуальный язык.</p><b>↗</b></article>
+        <article class="process-item"><span>02</span><h3>Interface</h3><p>Композиция, типографика, адаптив.</p><b>↗</b></article>
+        <article class="process-item"><span>03</span><h3>Motion</h3><p>Scroll choreography и micro‑UX.</p><b>↗</b></article>
+        <article class="process-item"><span>04</span><h3>Build</h3><p>Чистый код, производительность, QA.</p><b>↗</b></article>
+      </div>
+    </section>
+
+    <section class="testimonial section-shell">
+      <div class="quote-mark">“</div>
+      <blockquote>Сайт должен не просто показывать информацию. Он должен создавать ощущение бренда ещё до того, как человек прочитал первый абзац.</blockquote>
+      <div class="quote-author"><span class="avatar">AE</span><div><strong>AETHER Studio</strong><small>Digital Experience Manifesto</small></div></div>
+    </section>
+
+    <section class="contact section-shell" id="contact">
+      <div class="contact-grid">
+        <div class="contact-copy">
+          <div class="section-label reveal-up">[ 04 / NEXT PROJECT ]</div>
+          <h2 class="contact-title" data-splitting>MAKE IT<br><span>UNFORGETTABLE.</span></h2>
+        </div>
+        <a href="mailto:hello@example.com" class="contact-orb magnetic" aria-label="Написать нам">
+          <span>START<br>PROJECT</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M9 5h10v10"/></svg>
+        </a>
+      </div>
+      <footer class="footer">
+        <span>© 2026 AETHER</span>
+        <span>ALMATY / ASTANA</span>
+        <a href="#top">BACK TO TOP ↑</a>
+      </footer>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.0/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.0/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.3.26/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@14.2.0/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/splitting@1.0.6/dist/splitting.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.1/dist/vanilla-tilt.min.js"></script>
+  <script type="importmap">
+    {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.186.0/build/three.module.js"}}
+  </script>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
